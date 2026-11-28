@@ -8,7 +8,7 @@ The goal is not simply to train a model, but to understand what to reuse, what t
 
 ## Project Scope:
 
-The curriculum focuses on:
+The repository focuses on:
 
 - Understanding the relationship between pretraining and downstream tasks.
 - Using pretrained models as feature extractors.
