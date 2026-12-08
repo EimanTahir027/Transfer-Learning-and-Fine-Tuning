@@ -2,6 +2,7 @@
 
 A structured, hands-on exploration of adapting pretrained models to new tasks across computer vision and natural language processing.
 
+
 This repository follows a seven-day learning path covering transfer learning fundamentals, feature extraction, fine-tuning strategies, domain adaptation, and a custom-task project. It connects conceptual understanding with implementation decisions, experiment design, and model evaluation.
 
 The goal is not simply to train a model, but to understand what to reuse, what to update, how to evaluate the result, and when adaptation is worth the added complexity.
