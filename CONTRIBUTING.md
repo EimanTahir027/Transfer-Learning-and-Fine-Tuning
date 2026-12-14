@@ -8,6 +8,7 @@ We love your input! We want to make contributing to this project as easy and tra
 - Proposing new features
 - Becoming a maintainer
 
+
 ## Steps to contribute
 
 - Comment on the issue you want to work on. Make sure it's not assigned to someone else.
