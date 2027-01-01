@@ -11,6 +11,7 @@ The goal is not simply to train a model, but to understand what to reuse, what t
 
 ## Project Scope:
 
+
 The repository focuses on:
 
 - Understanding the relationship between pretraining and downstream tasks.
